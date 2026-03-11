@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Example</title>
+</head>
+<body>
+  <h1>Image Example</h1>
+  <img src="image.jpg" alt="My Image" width="1000" height="1080">
+</body>
+</html>
